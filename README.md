@@ -46,6 +46,10 @@ assets/motion/            template HyperFrames, GSAP, fonte Inter, efeitos sonor
 assets/exemplo/           projeto.json e roteiro.json de exemplo
 ```
 
+## Licença
+
+Código e documentação desta skill: [MIT](LICENSE). Os componentes de terceiros abaixo mantêm as próprias licenças.
+
 ## Terceiros
 
 - [GSAP](https://gsap.com) (`assets/motion/lib/gsap.min.js`): licença padrão sem custo da GreenSock/Webflow.
