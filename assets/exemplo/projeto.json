@@ -1,0 +1,72 @@
+{
+  "nome": "Marca Exemplo - economia na conta de luz",
+  "finalidade": "Criativo de trafego pago (Meta Ads) para captar leads",
+  "plataforma": "meta-reels",
+  "publico": "Donos de casa e pequenos comercios que acham a conta de luz cara",
+  "mensagem": "Economize ate 30% na conta de luz sem investir em placa solar, com base na Lei 14.300/2022",
+  "cta": "Saiba mais",
+  "confirmacoes": ["(registre aqui cada condicao confirmada pelo cliente, ex.: 'Sem fidelidade')", "(ex.: simulacao R$500 -> R$350 aprovada, exibida como 'Simulacao')"],
+
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 60,
+    "container": "mp4",
+    "codec": "h264",
+    "qualidade": "alta"
+  },
+
+  "edicao": {
+    "um_video_por_bruto": true,
+    "velocidade": 1.1,
+    "cortar_pausas": true,
+    "silencio_db": -35,
+    "pausa_min": 0.28,
+    "respiro": 0.07,
+    "punch_in": [1.44, 1.71],
+    "rosto_altura": 0.37,
+    "segura_final": 2.0,
+    "loudness": -14,
+    "volume_efeitos": 1.0,
+    "musica": null,
+    "volume_musica": 0.12
+  },
+
+  "legendas": {
+    "idioma": "pt",
+    "modelo_whisper": "small",
+    "vocabulario": "Marca Exemplo, Lei 14.300/2022, conta de energia, placa solar, 30%",
+    "max_palavras": 3,
+    "max_caracteres": 16,
+    "destaques": "^(30%|14\\.300.*|lei|marca exemplo|placa|placas|solar|solares|nada|economizar|economia|desconto|reduzir|botão|mais|investir|comigo|negócio)$",
+    "alertas": "^(caro|cara)$"
+  },
+
+  "marca": {
+    "nome": "Marca Exemplo",
+    "slogan": "Seu slogan aqui",
+    "icone": "raio",
+    "logo": null,
+    "cor": "#3bea62",
+    "cor_escura": "#13a83a",
+    "cor_alerta": "#ff4d4d",
+    "fundo": "#070a08",
+    "painel": "#0c110e",
+    "cartao": "#121a15",
+    "cor_texto_botao": "#04150a",
+    "fonte": "Inter",
+    "fonte_arquivo": null
+  },
+
+  "juntar": [
+    {"janela": "marc\\w*( (de|do|da))? ex\\w*", "max": 4, "texto": "Marca Exemplo"},
+    {"sequencia": ["^14$", "^\\.?300$", "^barra$", "^2022$"], "min": 2, "texto": "14.300/2022",
+     "partes": ["14", "14.300", "14.300/2022", null], "fim_contagem": 1, "sufixo_em": 2}
+  ],
+
+  "cartao_final": {
+    "titulo_html": "Economize até <em>30%</em><br />na conta de luz",
+    "subtitulo": "sem investir em placa solar",
+    "chips": ["Sem obras", "Sem placas", "Sem taxa de adesão"]
+  }
+}

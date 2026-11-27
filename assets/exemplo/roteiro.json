@@ -1,0 +1,149 @@
+{
+ "_ajuda": "Um item em 'videos' por video final. Tempos ancorados na fala: 'w:palavra' = inicio, 'e:palavra' = fim, '#2' = 2a ocorrencia, '+0.2'/'-0.1' = ajuste em segundos. Tipos de cena e campos: references/roteiro.md",
+ "videos": [
+  {
+   "id": "01_VoceSabia_Economize30",
+   "take": "IMG_0001",
+   "remover": [],
+   "_fala": "(transcricao do take, para referencia) Ex.: 'Voce sabia que pode economizar ate 30% na conta de energia sem investir em placa solar? Isso e possivel pela Lei 14.300/2022... Fale comigo e saiba como.'",
+   "cenas": [
+    {
+     "type": "destaque",
+     "t": "w:30%",
+     "end": "e:energia#1",
+     "pre": "Economize até",
+     "numero": 30,
+     "sufixo": "%",
+     "pill": "na conta de luz"
+    },
+    {
+     "type": "nega",
+     "t": "w:sem#1-0.05",
+     "end": "e:solares+0.25",
+     "kicker": "Sem investimento",
+     "titulo": "Sem placa solar",
+     "icone": "solar",
+     "chips": [
+      {
+       "txt": "Sem obras",
+       "t": "w:investir"
+      },
+      {
+       "txt": "Sem reforma",
+       "t": "w:placas?"
+      },
+      {
+       "txt": "Sem instalação",
+       "t": "w:solares"
+      }
+     ]
+    },
+    {
+     "type": "selo",
+     "t": "w:isso",
+     "count": "w:14.300/2022",
+     "end": "e:14.300/2022+0.3",
+     "kicker": "Geração compartilhada",
+     "titulo": "Garantido por lei",
+     "prefixo": "Lei ",
+     "numero": 14300,
+     "formato": "milhar",
+     "sufixo": "/2022",
+     "sub": "Lei federal da geração distribuída"
+    },
+    {
+     "type": "marca",
+     "t": "w:com",
+     "end": "w:reduzir-0.2"
+    },
+    {
+     "type": "comparacao",
+     "t": "w:reduzir-0.1",
+     "end": "e:energia#2+0.15",
+     "kicker": "Simulação",
+     "titulo": "Sua conta com a gente",
+     "antes": {
+      "rotulo": "Antes",
+      "valor": 500
+     },
+     "depois": {
+      "rotulo": "Depois",
+      "valor": 350
+     },
+     "prefixo": "R$ ",
+     "badge": "-30%"
+    },
+    {
+     "type": "cta",
+     "t": "w:fale",
+     "tap": "w:saiba"
+    }
+   ]
+  }
+ ],
+ "_exemplos_de_outras_cenas": {
+  "_nota": "Apenas referencia de formato (nao e processado). Copie para 'cenas' de um video e ancore nas palavras reais.",
+  "cenas": [
+   {
+    "type": "alerta",
+    "t": "w:pagando",
+    "red": "w:caro",
+    "end": "e:energia+0.15",
+    "kicker": "Sua conta hoje",
+    "titulo": "Conta de energia",
+    "rotulo": "Conta de luz",
+    "sub": "Residencial · mensal",
+    "prefixo": "R$",
+    "valor": 500,
+    "sufixo": ",00",
+    "tag": "▲ Muito cara",
+    "icone": "raio"
+   },
+   {
+    "type": "lista",
+    "t": "w:salão-0.25",
+    "end": "e:negócio+0.1",
+    "kicker": "Para o seu negócio",
+    "titulo": "Qualquer tipo de empresa",
+    "itens": [
+     {
+      "txt": "Salão",
+      "icone": "tesoura",
+      "t": "w:salão"
+     },
+     {
+      "txt": "Barbearia",
+      "icone": "pente",
+      "t": "w:barbearia"
+     },
+     {
+      "txt": "Restaurante",
+      "icone": "talher",
+      "t": "w:restaurante"
+     }
+    ]
+   },
+   {
+    "type": "painel",
+    "t": "w:garantia",
+    "end": "e:garantia+1.5",
+    "kicker": "Garantia",
+    "titulo": "Sem risco",
+    "icone": "escudo",
+    "texto": "<em>7 dias</em> grátis",
+    "sub": "cancele quando quiser"
+   },
+   {
+    "type": "destaque",
+    "t": "w:gastar",
+    "end": "e:nada+0.1",
+    "pre": "Sem gastar nada",
+    "texto": "R$ 0",
+    "pill": "de investimento"
+   }
+  ],
+  "cartao_final": {
+   "titulo_html": "Reduza a conta de luz<br />do seu <em>negócio</em>"
+  }
+ }
+}
